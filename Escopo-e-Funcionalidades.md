@@ -22,6 +22,6 @@ O CHAVEIA foi projetado sob a premissa de fricção zero, eliminando etapas buro
 
 | Pilar de Design | Aplicação Prática |
 | :--- | :--- |
-| **Fricção Zero** | Conclusão das tarefas principais em no máximo três cliques, sem obrigatoriedade de login. |
+| **Fricção Zero** | Conclusão das tarefas principais em poucos cliques, sem obrigatoriedade de login. |
 | **Design Solar** | Paleta de cores de alto contraste e tipografia dimensionada para leitura perfeita sob a luz do sol. |
 | **Arquitetura PWA** | Carregamento rápido e consumo mínimo de dados móveis em celulares. |
