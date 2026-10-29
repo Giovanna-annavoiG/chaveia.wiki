@@ -1,0 +1,7 @@
+# Navegação
+
+1. [Página Inicial](Home)
+2. [O Problema](O-Problema)
+3. [Escopo e Funcionalidades](Escopo-e-Funcionalidades)
+4. [Arquitetura e Tecnologias](Arquitetura-e-Tecnologias)
+5. [Planejamento e Cronograma](Planejamento-e-Cronograma)
