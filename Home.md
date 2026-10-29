@@ -1,4 +1,5 @@
 # Documentação do Projeto CHAVEIA
+<img width="1250" height="420" alt="logo_CHAVEIA-trans" src="https://github.com/user-attachments/assets/565c2e2e-31fa-43ef-9cf4-a888f4517235" />
 
 ---
 
