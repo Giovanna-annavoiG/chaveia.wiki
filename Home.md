@@ -34,7 +34,7 @@ O CHAVEIA elimina barreiras de entrada ao oferecer um sistema de chaveamento aut
 
 Utilize a barra lateral para navegar entre os tópicos completos da documentação:
 
-1. **Diagnóstico do Problema:** Análise dos gargalos e logísticos enfrentados na praia.
+1. **O Problema:** Análise dos gargalos e logísticos enfrentados na praia.
 2. **Escopo e Funcionalidades:** Detalhamento das ferramentas do MVP e premissas de UX.
 3. **Arquitetura e Tecnologias:** Especificações técnicas do Front-end, Back-end e Banco de Dados.
 4. **Planejamento e Cronograma:** Fases de desenvolvimento e projeções de funcionalidades futuras.
