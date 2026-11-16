@@ -1,6 +1,17 @@
 # Escopo e Funcionalidades do MVP
 
 ---
+## Objetivo Geral
+Desenvolver uma aplicação web responsiva denominada **CHAVEIA**, acessível diretamente pelo navegador sem necessidade de instalação, voltada à automação de chaveamentos, gestão de inscrições e conexão entre praticantes de esportes de areia em Santos.
+
+## Objetivos Específicos
+Para atingir o objetivo geral, estabelecem-se os seguintes objetivos específicos:
+* **Projetar** uma interface *Mobile-First* acolhedora e de alto contraste, com fluxo simplificado (baixo atrito), visando incentivar a adesão de novos praticantes e garantir legibilidade sob luz solar;
+* **Implementar** a camada de apresentação dinâmica em **React** integrada a uma API em **Node.js**, automatizando a geração de chaves, o emparelhamento de competidores e a atualização instantânea dos placares;
+* **Estruturar** a persistência de dados e a autenticação de usuários por meio da plataforma **Supabase**, assegurando a integridade dos registros de atletas, torneios e resultados;
+* **Validar** a usabilidade, a responsividade e a estabilidade do sistema por meio de cenários simulados de torneios esportivos em dispositivos móveis.
+
+---
 
 ## A Solução CHAVEIA
 
