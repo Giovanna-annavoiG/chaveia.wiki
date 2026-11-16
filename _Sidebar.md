@@ -5,3 +5,4 @@
 3. [Escopo e Funcionalidades](Escopo-e-Funcionalidades)
 4. [Arquitetura e Tecnologias](Arquitetura-e-Tecnologias)
 5. [Planejamento e Cronograma](Planejamento-e-Cronograma)
+6. [Prototipação e Design](Prototipacao-e-Design)
